@@ -1,0 +1,27 @@
+# Copy this file to config.toml and fill in your own settings.
+# config.toml is ignored by git and must not be shared.
+
+[llm]
+base_url = "https://<your-openai-compatible-endpoint>/v1"
+api_key = "<your-llm-api-key>"
+model = "<your-model>"
+timeout = 30
+
+# 每个 [mcp.<别名>] 是一个独立的 stdio MCP 服务；工具会加 "<别名>__" 前缀。
+[mcp.qweather]
+enabled = true
+command = "F:\\path\\to\\02-installable-mcp\\server\\.venv\\Scripts\\qweather-mcp.exe"
+args = []
+timeout = 30
+
+[mcp.baidu_map]
+enabled = true
+# 本机 Node.js 的 node.exe；也可在 PATH 中配置 node。
+command = "D:\\Program Files\\nodejs\\node.exe"
+# 先在本目录的 baidu-map 下执行 npm install，安装官方 @baidumap/mcp-server-baidu-map。
+args = ["F:\\path\\to\\02-installable-mcp\\client\\baidu-map\\node_modules\\@baidumap\\mcp-server-baidu-map\\dist\\index.js"]
+timeout = 30
+
+[mcp.baidu_map.env]
+# 百度地图开放平台申请的 AK；当前示例是占位符，地图工具会返回鉴权错误。
+BAIDU_MAP_API_KEY = "<your-baidu-map-api-key>"

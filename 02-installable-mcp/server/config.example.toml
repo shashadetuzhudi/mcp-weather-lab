@@ -1,0 +1,8 @@
+# Copy this file to config.toml and fill in your own QWeather credentials.
+# config.toml is ignored by git and must not be shared.
+
+[qweather]
+api_key = "<your-qweather-api-key>"
+api_host = "https://<your-dedicated-api-host>"
+timeout = 10
+trust_env = false

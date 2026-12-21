@@ -1,0 +1,8 @@
+{
+  "name": "qweather-mcp-client-baidu-tools",
+  "private": true,
+  "description": "Local npm dependency for the client-side Baidu Map MCP integration experiment.",
+  "dependencies": {
+    "@baidumap/mcp-server-baidu-map": "1.0.5"
+  }
+}

@@ -1,0 +1,7 @@
+# Local runtime environments and credentials
+**/.venv/
+**/config.toml
+**/__pycache__/
+**/*.pyc
+**/node_modules/
+server/dist/

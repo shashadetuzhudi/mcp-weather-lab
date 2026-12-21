@@ -1,0 +1,16 @@
+# Copy this file to config.toml and fill in your own credentials.
+# config.toml is ignored by git and must not be shared.
+
+[llm]
+base_url = "https://<your-openai-compatible-endpoint>/v1"
+api_key = "<your-llm-api-key>"
+model = "<your-model>"
+timeout = 30
+
+[qweather]
+api_key = "<your-qweather-api-key>"
+api_host = "https://<your-dedicated-api-host>"
+timeout = 10
+
+[agent]
+max_turns = 6

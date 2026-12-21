@@ -1,0 +1,18 @@
+# Local-only third experiment, not part of this public repository yet.
+/03-qweather-readonly-mcp/
+
+# Virtual environments, installed node dependencies, editor state and caches.
+**/.venv/
+**/node_modules/
+.idea/
+**/__pycache__/
+**/*.pyc
+
+# Real local credentials and runtime state.
+**/config.toml
+**/host_config.json
+**/.npm-cache/
+**/.tools/
+
+# Local build outputs.
+02-installable-mcp/server/dist/

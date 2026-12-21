@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "qweather-mcp"
+version = "0.2.0"
+description = "Learning package: an independent QWeather MCP stdio server."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp==2.4.0",
+    "requests==2.32.5",
+]
+
+[project.scripts]
+qweather-mcp = "qweather_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qweather_mcp"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/README.md",
+    "/pyproject.toml",
+    "/src/qweather_mcp",
+    "/tests",
+]
